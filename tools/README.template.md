@@ -5,6 +5,17 @@ I'm **John Bommeraveni Joseph (John B Joseph)**, Co-founder and Chief Product an
 
 {{pills_top}}
 
+<a href="https://www.amazon.in/dp/B0HW68F6DV"><img src="assets/book-cover.jpg" align="left" width="120" alt="Cover of I Knew Nothing About Quantum by John Bommeraveni Joseph"></a>
+
+**New book, out now on Kindle: [I Knew Nothing About Quantum](https://www.amazon.in/dp/B0HW68F6DV)**<br>
+*A plain-English guide to quantum computers, the threat to today's encryption, and the new locks that replace it.*
+
+Quantum computing and post-quantum cryptography explained from zero: what a qubit really is, splitting 15 with a pen the way Shor's algorithm would, why AES survives while RSA and elliptic curves don't, a toy lattice under ML-KEM and ML-DSA, and a bank's migration plan.
+
+[Amazon.in](https://www.amazon.in/dp/B0HW68F6DV) · [Amazon.com](https://www.amazon.com/dp/B0HW68F6DV) · Kindle edition, published 18 December 2026 · paperback to follow
+
+<br clear="left">
+
 {{pic2 ticker|Latest activity from the contributions ledger, refreshed automatically.|width="100%"}}
 
 {{pic2 sec-work|What I'm working on. Three problems I can't stop thinking about.|width="100%"}}
