@@ -33,7 +33,7 @@ def _stats():
             d = json.load(f)
         return d["lab_active_users"]["display"], str(d["countries"]["display"]), d["controls"]["display"]
     except (OSError, KeyError, ValueError):
-        return "12,000+", "34", "400+"
+        return "13,000+", "34", "400+"
 
 
 LEARNERS, COUNTRIES, CONTROLS = _stats()
