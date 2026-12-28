@@ -5,6 +5,9 @@ I'm **John Bommeraveni Joseph (John B Joseph)**, Co-founder and Chief Product an
 
 {{pills_top}}
 
+**First published CVE: [CVE-2026-160638](https://www.cve.org/CVERecord?id=CVE-2026-160638)**<br>
+I found a session cookie bug in [oc](https://github.com/only-cli/oc), an open-source command-line web tool for AI agents, and reported it privately. Severity: Low. [VulnCheck advisory](https://www.vulncheck.com/advisories/oc-through-0.5.10-cookie-disclosure-via-missing-host-only-flag) · [maintainer advisory](https://github.com/only-cli/oc/security/advisories/GHSA-h7ww-rm7j-xfmc) · [proposed fix](https://github.com/only-cli/oc/pull/152)
+
 <a href="https://www.amazon.in/dp/B0HW68F6DV"><img src="assets/book-cover.jpg" align="left" width="120" alt="Cover of I Knew Nothing About Quantum by John Bommeraveni Joseph"></a>
 
 **Author of [I Knew Nothing About Quantum](https://www.amazon.in/dp/B0HW68F6DV)**, out now on Kindle<br>
