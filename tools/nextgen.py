@@ -1309,3 +1309,63 @@ def newsletter(published, latest, logo_uri, c, m="d"):
     alt = ("GRC Made Simple Daily newsletter. Hey Control Freaks! " + NL_LEAD + " %s editions published, new every weekday. Latest: " % published +
            "; ".join("%s %s" % e for e in latest) + ". Subscribe on LinkedIn.")
     return svg(W, H, bg + "".join(b) + tracer(W, H, 22, c, seedof("nl", m)), alt, css)
+
+
+# First published CVE (John, 2026-12-28). Every value is on the public record: cve.org, the GHSA, oc PR #152.
+CVE_BODY = ("I found a session cookie bug in oc, an open-source command-line web tool for AI agents. It could send a "
+            "site's cookie to that site's subdomains. I reported it privately.")
+CVE_FACTS = [("Credited as", "Finder"), ("Severity", "Low"), ("Affected", "oc through 0.5.10"), ("Published by", "VulnCheck")]
+CVE_STEPS = [("11 Nov 2026", "Reported privately"), ("18 Nov 2026", "Advisory published"),
+             ("27 Dec 2026", "CVE published"), ("28 Dec 2026", "Fix proposed")]
+
+
+def cve(c, m="d"):
+    """One card: the CVE number large, the record's key facts, and the disclosure timeline."""
+    dsk = m == "d"
+    W, P = (840, 32) if dsk else (420, 22)
+    cid, b = "CVE-2026-160638", []
+    lw = 456 if dsk else W - 2 * P
+    b.append(label(P, 44, "First published CVE", c, 12.5, color=c["accent"]))
+    hs = 46 if dsk else 40
+    b.append(text(P, 44 + hs + 8, cid, "b", hs, c["ink"], track=-0.035 * hs))
+    y = 44 + hs + 46
+    fs, lh = (17, 26) if dsk else (16.5, 25)
+    for ln in wrap(CVE_BODY, "r", fs, lw, 9):
+        b.append(text(P, y, ln, "r", fs, c["body"]))
+        y += lh
+    left = y
+    # facts
+    fx, fy = (536, 36) if dsk else (P, left + 12)
+    fw, rh = W - P - fx, 43
+    for i, (k, v) in enumerate(CVE_FACTS):
+        if i or not dsk:
+            b.append('<path d="M%s %s H%s" stroke="%s"/>' % (fx, _fmt(fy + i * rh + .5), fx + fw, c["hair"]))
+        b.append(text(fx, fy + i * rh + 27, k, "r", 15, c["mute"]))
+        b.append(text(fx + fw, fy + i * rh + 27, v, "b", 16, c["ink"], anchor="end"))
+    if dsk:
+        b.append('<path d="M510 36 V%s" stroke="%s"/>' % (_fmt(left - 14), c["hair"]))
+    y = max(left, fy + 4 * rh) + (14 if dsk else 8)
+    b.append('<path d="M%s %s H%s" stroke="%s"/>' % (P, _fmt(y + .5), W - P, c["hair"]))
+    y += 30
+    n = len(CVE_STEPS)
+    if dsk:
+        step = (W - 2 * P) / n
+        b.append('<path d="M%s %s H%s" stroke="%s" stroke-width="2"/>' % (P + 6, y, _fmt(P + 6 + step * (n - 1)), c["hair2"]))
+        for i, (dt_, t) in enumerate(CVE_STEPS):
+            x = P + i * step
+            b.append('<circle cx="%s" cy="%s" r="6" fill="%s"/>' % (_fmt(x + 6), y, c["brand"]))
+            b.append(text(x, y + 31, t, "b", 15.5, c["ink"]))
+            b.append(text(x, y + 52, dt_, "r", 14, c["mute"]))
+        H = int(y + 78)
+    else:
+        b.append('<path d="M%s %s V%s" stroke="%s" stroke-width="2"/>' % (P + 6, y, y + 34 * (n - 1), c["hair2"]))
+        for i, (dt_, t) in enumerate(CVE_STEPS):
+            yy = y + i * 34
+            b.append('<circle cx="%s" cy="%s" r="6" fill="%s"/>' % (P + 6, yy, c["brand"]))
+            b.append(text(P + 26, yy + 5.5, t, "b", 15.5, c["ink"]))
+            b.append(text(W - P, yy + 5.5, dt_, "r", 14, c["mute"], anchor="end"))
+        H = int(y + 34 * (n - 1) + 30)
+    bg = '<rect x=".5" y=".5" width="%d" height="%d" rx="22" fill="%s" stroke="%s"/>' % (W - 1, H - 1, c["panel"], c["hair"])
+    alt = "First published CVE: %s. %s %s. %s." % (
+        cid, CVE_BODY, "; ".join("%s: %s" % f for f in CVE_FACTS), "; ".join("%s, %s" % (t, dt_) for dt_, t in CVE_STEPS))
+    return svg(W, H, bg + "".join(b), alt)

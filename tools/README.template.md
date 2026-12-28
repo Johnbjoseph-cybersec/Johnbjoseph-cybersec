@@ -5,8 +5,9 @@ I'm **John Bommeraveni Joseph (John B Joseph)**, Co-founder and Chief Product an
 
 {{pills_top}}
 
-**First published CVE: [CVE-2026-160638](https://www.cve.org/CVERecord?id=CVE-2026-160638)**<br>
-I found a session cookie bug in [oc](https://github.com/only-cli/oc), an open-source command-line web tool for AI agents, and reported it privately. Severity: Low. [VulnCheck advisory](https://www.vulncheck.com/advisories/oc-through-0.5.10-cookie-disclosure-via-missing-host-only-flag) · [maintainer advisory](https://github.com/only-cli/oc/security/advisories/GHSA-h7ww-rm7j-xfmc) · [proposed fix](https://github.com/only-cli/oc/pull/152)
+<a href="https://www.cve.org/CVERecord?id=CVE-2026-160638">{{pic2 cve|First published CVE: CVE-2026-160638. John B Joseph is credited as finder of a session cookie bug in oc, an open-source command-line web tool for AI agents. Severity Low. Reported privately 11 November 2026, advisory published 18 November, CVE published by VulnCheck 27 December, fix proposed 28 December.|width="100%"}}</a>
+
+[CVE record](https://www.cve.org/CVERecord?id=CVE-2026-160638) · [VulnCheck advisory](https://www.vulncheck.com/advisories/oc-through-0.5.10-cookie-disclosure-via-missing-host-only-flag) · [Maintainer advisory](https://github.com/only-cli/oc/security/advisories/GHSA-h7ww-rm7j-xfmc) · [Proposed fix](https://github.com/only-cli/oc/pull/152)
 
 <a href="https://www.amazon.in/dp/B0HW68F6DV"><img src="assets/book-cover.jpg" align="left" width="120" alt="Cover of I Knew Nothing About Quantum by John Bommeraveni Joseph"></a>
 

@@ -241,6 +241,7 @@ LAB = ("FREE WITH AN ACCOUNT", "GRC Practice Lab",
 
 def build_static(merged_n, open_n, total_n, recog_n, orgs_n):
     themed("hero", lambda c, m: N.hero(c, proof_items(), m), mobile=True)
+    themed("cve", lambda c, m: N.cve(c, m), mobile=True)
     prov = sum(p for _, p, _ in CROSSWALKS)
     maps = sum(mm for _, _, mm in CROSSWALKS)
     items = [
