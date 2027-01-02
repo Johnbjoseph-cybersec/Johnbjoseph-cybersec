@@ -189,7 +189,7 @@ def hero(c):
     b.append(text(PAD - bearing, nb, "John B Joseph", "b", ns, c["ink"], track=-1.1))
     ts = 22
     tb = nb + 40
-    b.append(text(PAD - _left_bearing("m", "C", ts), tb, "Co-founder & CPTO, Purplecop Security", "m", ts, c["body"]))
+    b.append(text(PAD - _left_bearing("m", "F", ts), tb, "Founder & CEO, GRC Made Simple", "m", ts, c["body"]))
 
     # lanes: a hairline (with a short brand cap, as in the footer rule), then the three tags
     ry = tb + 32
@@ -206,7 +206,7 @@ def hero(c):
         b.append('<circle cx="%s" cy="%s" r="%d" fill="%s"/>' % (_fmt(x + dot_r), _fmt(cy), dot_r, c["brand"] if c["mode"] == "dark" else c["accent"]))
         b.append(text(x + 2 * dot_r + gap_dt, lb, t, "s", ls, c["ink"]))
         x += u + gap
-    return svg(W, H, "".join(b), "John B Joseph. Co-founder and CPTO, Purplecop Security. AI security, AI governance, post-quantum readiness, OT security.")
+    return svg(W, H, "".join(b), "John B Joseph. Founder and CEO, GRC Made Simple. AI security, AI governance, post-quantum readiness, OT security.")
 
 
 def _left_bearing(w, ch, size):

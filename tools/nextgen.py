@@ -305,7 +305,7 @@ def hero(c, proof_items, m="d"):
     y += 28 if m == "d" else 24
     es = 11 if m == "d" else 10
     et = es * 0.14
-    e1, e2 = "CO-FOUNDER & CPTO", "PURPLECOP SECURITY"
+    e1, e2 = "FOUNDER & CEO", "GRC MADE SIMPLE"
     parts.append('<g class="fi"%s>' % d(0.2))
     parts.append(mono(P, y, e1, es, c["body"], track=et, w="mm"))
     x2 = P + width(e1, "mm", es, et) + et
@@ -354,7 +354,7 @@ def hero(c, proof_items, m="d"):
                   % (i, _fmt(dur), _fmt(i * 1.7), _fmt(yy - 0.7), yy, c["brand"]))
     trace = tracer(W, H, 22, c, seedof("hero", m), dash=.1, base=10.0)
     body = bg + glow + "".join(pk) + "</g>" + trace + "".join(parts)
-    alt = ("John B Joseph. Co-founder and CPTO, Purplecop Security. " + " ".join(t for t, _ in HERO_LINE) + " " + HERO_SUB +
+    alt = ("John B Joseph. Founder and CEO, GRC Made Simple. " + " ".join(t for t, _ in HERO_LINE) + " " + HERO_SUB +
            " " + ". ".join("%s %s (%s)" % it for it in proof_items) + ".")
     return svg(W, H, body, alt, css)
 
@@ -1044,8 +1044,8 @@ def ticker(events, c, m="d"):
 
 # --------------------------------------------------------------------------------- intro
 SHIFTS = ["AI agents acting on real systems", "AI regulation becoming enforceable", "the move to post-quantum cryptography"]
-INTRO = ("I lead product and technology at Purplecop Security, where we build compliance automation for GRC, "
-         "AI governance and privacy. My work sits where three shifts meet:")
+INTRO = ("I run GRC Made Simple, where people learn GRC, AI governance and security by doing the work. "
+         "My work sits where three shifts meet:")
 
 
 def intro(c, m="d"):
